@@ -1,0 +1,2 @@
+Laki eläkelaitoksen vakavaraisuusrajan laskemisesta ja sijoitusten hajauttamisesta
+Eduskunnan päätöksen mukaisesti säädetään:
