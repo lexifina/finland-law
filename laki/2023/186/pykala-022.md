@@ -1,0 +1,5 @@
+# 22 § Erityinen kielto-oikeus
+
+Finanssivalvonnan on kiellettävä kuluttajaluottojen tarjoaminen ja vertaislainanvälitys, jota harjoitetaan tämän lain vastaisesti ilman rekisteröintiä. Finanssivalvonnan on myös kiellettävä asiakasvarojen vastaanottaminen, jos asiakasvaroja vastaanotetaan ilman 11 §:n mukaisesti myönnettyä oikeutta tai jos luotonantaja tai vertaislainanvälittäjä on olosuhteissa tapahtuneen muutoksen johdosta tullut ilmeisen sopimattomaksi vastaanottamaan asiakasvaroja. Kielto voidaan, jos siihen on erityistä syytä, kohdistaa myös tällaista toimintaa harjoittavan palveluksessa olevaan henkilöön tai muuhun, joka toimii hänen lukuunsa.
+
+Finanssivalvonta voi asettaa tässä pykälässä tarkoitetun kiellon tehosteeksi uhkasakon. Edellä 1 momentissa tarkoitettua kieltoa on tehostettava uhkasakolla, ellei se erityisestä syystä ole tarpeetonta tai Finanssivalvonta katso, että tulisi saattaa arvioitavaksi, täyttääkö menettely 23 §:n 1 tai 2 momentissa säädetyn rikoksen tunnusmerkistön. Uhkasakosta säädetään uhkasakkolaissa (1113/1990).

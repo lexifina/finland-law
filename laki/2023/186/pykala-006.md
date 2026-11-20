@@ -1,0 +1,5 @@
+# 6 § Luotettavuus
+
+Ilmoituksen tekijää tai 7 §:n 1 momentissa tarkoitettua henkilöä ei pidetä 5 §:n 1 momentin 3 kohdassa edellytetyllä tavalla luotettavana, jos hänet on lainvoiman saaneella tuomiolla viiden arviota edeltäneen vuoden aikana tuomittu vankeusrangaistukseen tai kolmen arviota edeltäneen vuoden aikana sakkorangaistukseen rikoksesta, jonka voidaan katsoa osoittavan hänen olevan ilmeisen sopimaton harjoittamaan kuluttajaluottojen tai asuntoyhteisöluottojen tarjoamista taikka vertaislainanvälitystä, omistamaan mainitunlaista toimintaa harjoittavaa yhteisöä tai toimimaan sen hallituksen jäsenenä tai varajäsenenä, toimitusjohtajana tai toimitusjohtajan sijaisena taikka muussa ylimmässä johdossa, taikka jos hän on muutoin aikaisemmalla toiminnallaan osoittanut olevansa ilmeisen sopimaton toimimaan mainitunlaisessa tehtävässä.
+
+Finanssivalvonnalla on oikeus saada sakon täytäntöönpanosta annetun lain (672/2002) 46 §:ssä tarkoitetusta sakkorekisteristä tiedot, jotka ovat tarpeen 1 momentissa tarkoitetun henkilön luotettavuuden selvittämiseksi. Finanssivalvonnan oikeudesta saada tietoja rikosrekisteristä säädetään rikosrekisterilaissa (770/1993).

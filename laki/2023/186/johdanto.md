@@ -1,0 +1,2 @@
+Laki eräiden luotonantajien ja luotonvälittäjien rekisteröinnistä
+Eduskunnan päätöksen mukaisesti säädetään:
