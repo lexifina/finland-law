@@ -1,0 +1,8 @@
+# 69 § Valvontaviranomaisten sopimus valvontatehtävien siirtämisestä
+Luku: 9 luku Valvonta, hallinnolliset seuraamukset ja vahingonkorvausvastuu
+
+Jos muussa ETA-valtiossa kuin Suomessa rekisteröidyn vakuutusedustajan tai sivutoimisen vakuutusedustajan ensisijainen liikepaikka sijaitsee Suomessa, Finanssivalvonta voi tehdä kotijäsenvaltion toimivaltaisen viranomaisen kanssa sopimuksen siitä, että Finanssivalvonta suorittaa kotijäsenvaltion toimivaltaisen viranomaisen vastuulla olevia tehtäviä. Sopimus direktiivin I–III luvussa tarkoitettujen tehtävien siirtämisestä on mitätön. Sovittujen tehtävien suorittamiseen sovelletaan Suomen lakia. Tehtävien vastaanottamisesta voidaan periä korvaus, jonka perimisestä ja suuruudesta päättää Finanssivalvonnan johtokunta.
+
+Jos Suomessa rekisteröidyn vakuutusedustajan tai sivutoimisen vakuutusedustajan ensisijainen liikepaikka sijaitsee vastaanottavassa jäsenvaltiossa, Finanssivalvonta voi tehdä vastaanottavan jäsenvaltion toimivaltaisen viranomaisen kanssa sopimuksen siitä, että vastaanottavan jäsenvaltion toimivaltainen viranomainen suorittaa Finanssivalvonnan vastuulla olevia tehtäviä. Sopimus tämän lain 2 ja 4 luvun mukaisten tehtävien siirtämisestä on mitätön. Tehtävien siirtämisestä Euroopan vakuutus- ja lisäeläkeviranomaiselle tai vastaanottavan jäsenvaltion toimivaltaiselle viranomaiselle voidaan maksaa korvaus.
+
+Edellä 1 ja 2 momentissa tarkoitettu sopimus voidaan tehdä, jos se on tämän lain noudattamiseen liittyvän valvonnan tehokkaan järjestämisen kannalta perusteltua. Valvontaviranomaisten on perusteltava sopimuksen tekeminen ja ilmoitettava asiasta vakuutusedustajalle tai sivutoimiselle vakuutusedustajalle sekä Euroopan vakuutus- ja lisäeläkeviranomaiselle ja Euroopan komissiolle viipymättä.
