@@ -1,0 +1,9 @@
+# 50 § Päivärahan määräytyminen
+Osa: III OSA ETUUDET
+Luku: 10 luku Ansionmenetyskorvaukset ja pysyvän haitan korvaaminen
+
+Päiväraha perustuu vuosityöansioon. Päiväraha on 1/360 vahingoittuneen 61–66 §:n mukaisesta vuosityöansiosta. Kuitenkin, jos vahingoittunut oli vahinkopäivänä työsuhteessa tai jos hän teki työsuhteen rinnalla myös työtapaturma- ja ammattitautilain mukaan vakuutettua yrittäjätyötä, päiväraha määräytyy näiden ansioiden osalta enintään 28 päivän ajalta vahinkopäivästä lukien sitä lukuun ottamatta noudattaen, mitä työtapaturma- ja ammattitautilain 58 sekä 81 §:ssä säädetään.
+
+Jos maatalousyrittäjä ja hänen omaisensa osoittavat, että viimeisen vuoden aikana ennen vahinkotapahtuman sattumista maatalousyrittäjän eläkelain 16 tai 17 §:ssä tarkoitetuissa viljelmän työtuloon vaikuttavissa tekijöissä on tapahtunut muutos, joka korottaisi maatalousyrittäjän työtuloa sanotun lain säännösten mukaisesti, ja maatalousyrittäjä, mikäli hänet edelleen on vakuutettava, on tehnyt hakemuksensa työtulonsa tarkistamiseksi, otetaan edellä mainittu muutos huomioon vuosityöansiota määrättäessä. Muutoksen perustuessa mainitun lain 16 §:n 4 momentissa tarkoitettuun viljelmän tuottavuuteen voidaan aikaisemminkin tapahtunut muutos ottaa huomioon, mikäli se olosuhteisiin nähden on kohtuullista. Tässä momentissa tarkoitettua korotettua vuosityöansiota käytetään päivärahaa määrättäessä kuitenkin vain siltä osin kuin päiväraha myönnetään neljän kuukauden jälkeiselle ajalle vahinkotapahtuman sattumisesta.
+
+Edellä 2 momentissa tarkoitettua korotusta varten on esitettävä selvitys maatalousyrittäjätoiminnan laadussa, laajuudessa tai muodossa taikka maatalousyrittäjän työpanoksessa tapahtuneista muutoksista. Selvityksinä voidaan myös esittää työansioita koskevat tiedot maatalousyrittäjän kirjanpidosta tai verotusta varten pidettävistä muistiinpanoista.
