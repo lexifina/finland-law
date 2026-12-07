@@ -1,0 +1,2 @@
+Laki sairausvakuutuslain mukaisen omavastuuajan korvaamisesta maatalousyrittäjille
+Eduskunnan päätöksen mukaisesti säädetään:
