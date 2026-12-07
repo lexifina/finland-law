@@ -1,0 +1,8 @@
+# 14 a § Toimeentulotukiasian käsittely
+Luku: 3 luku Menettely toimeentulotukiasioissa
+
+Toimeentulotukiasia on käsiteltävä siten, että hakijan tai perheen oikeus välttämättömään toimeentuloon ja huolenpitoon ei vaarannu. Päätös toimeentulotuesta on tehtävä viivytyksettä, kuitenkin viimeistään seitsemäntenä arkipäivänä hakemuksen saapumisesta. Päätös toimeentulotuen myöntämisestä on pantava viivytyksettä täytäntöön.
+
+Sen estämättä, mitä 1 momentissa säädetään, perustoimeentulotukea myönnettäessä päätös hakemusajankohtaa seuraavaa kuukautta koskevasta hakemuksesta on tehtävä ja pantava täytäntöön viimeistään sanotun kuukauden ensimmäisenä arkipäivänä, jos hakemuksen saapumisesta on tuolloin kulunut enemmän kuin seitsemän arkipäivää. Jos hakemus koskee myöhäisempää aikaa kuin hakemusajankohtaa seuraavaa kuukautta, päätös on tehtävä ja pantava täytäntöön viimeistään hakemuksessa tarkoitetun ajanjakson ensimmäisenä arkipäivänä.
+
+Jos hakemus on puutteellinen, asiakkaalle on viimeistään seitsemäntenä arkipäivänä hakemuksen saapumisesta annettava tai lähetettävä yksilöity kehotus hakemuksen täydentämiseksi määräajassa. Päätös toimeentulotuesta on annettava viivytyksettä, kuitenkin viimeistään seitsemäntenä arkipäivänä siitä, kun täydennetty hakemus on saapunut. Jos asiakas ei ole määräajassa täydentänyt hakemustaan tai esittänyt hyväksyttävää syytä täydennyksen viivästymiselle, päätös tehdään käytettävissä olevien tietojen pohjalta viivytyksettä, kuitenkin viimeistään seitsemäntenä arkipäivänä määräajan päättymisestä. Asiakkaan suostumuksella päätös voidaan tehdä käytettävissä olevien tietojen pohjalta ennen määräajan päättymistä.
