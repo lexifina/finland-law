@@ -1,0 +1,2 @@
+Merimieseläkelaki
+Eduskunnan päätöksen mukaisesti säädetään:

@@ -1,0 +1,15 @@
+# 151 § Laiminlyöntimaksu
+Osa: III OSA VAKUUTTAMISTA JA KUSTANNUSTEN JAKOA KOSKEVAT SÄÄNNÖKSET
+Luku: 10 luku Eläketurvan järjestäminen ja eläkekassalle suoritettavat maksut
+
+Työnantaja, joka ei ole järjestänyt eläketurvaa viimeistään palkanmaksua seuraavan kalenterikuukauden kahdeksantena päivänä, on velvollinen maksamaan laiminlyöntimaksun, joka on enintään yhtä suuri kuin laiminlyöntiajalta maksettava eläkevakuutusmaksu. Laiminlyöntimaksua määrättäessä otetaan huomioon laiminlyöntiajan pituus, laiminlyönnin toistuvuus, laiminlyönnin tahallisuus, laiminlyöntiajan työeläkevakuutusmaksu ja laiminlyöntiajan työansiot.
+
+Jos eläkekassa katsoo, että työnantaja on laiminlyönyt tämän lain mukaisen eläketurvan järjestämisen, sen on tehtävä Valtiokonttorille hakemus laiminlyöntimaksun määräämisestä. Valtiokonttori ratkaisee päätöksellään, onko työnantaja laiminlyönyt tämän lain mukaisen eläketurvan järjestämisen ja määrää laiminlyöntimaksun, joka suoritetaan laiminlyöntimaksun määräämistä koskevan hakemuksen tehneelle eläkekassalle. Eläkekassa vastaa laiminlyöntimaksun perinnästä. Finanssivalvonta antaa tarkempia määräyksiä eläkekassalle maksetun laiminlyöntimaksun sekä laiminlyöntimaksuun liittyvien menojen käsittelystä eläkekassassa.
+
+Eläkekassa voi jättää 2 momentin mukaisen hakemuksen tekemättä, jos laiminlyöntiä ei voida pitää tahallisena ja laiminlyöntimaksun arvioitu määrä on enintään 215,98 euroa tai eläketurvan järjestämiseen velvollinen on toiminnallaan osoittanut, että ei ole pyrkinyt välttämään vakuuttamisvelvollisuuttaan tai jos laiminlyöntimaksua ei voitaisi määrätä 4 momentissa mainitusta syystä. Valtiokonttori jättää laiminlyöntimaksun kokonaan tai osittain määräämättä, jos laiminlyöntiä ei voida pitää tahallisena ja laiminlyöntimaksun määrääminen olisi 1 momentissa mainitut seikat huomioon ottaen tai muusta erityisestä syystä kohtuutonta.
+
+Laiminlyöntimaksua ei voida määrätä sille, jota epäillään samasta teosta esitutkinnassa, syyteharkinnassa tai tuomioistuimessa vireillä olevassa rikosasiassa tai jota vastaan samasta teosta nostettu syyte on tuomioistuimessa lainvoimaisesti ratkaistu.
+
+Mitä tässä laissa säädetään päätöksen tiedoksiannosta 107 §:n 4 momentissa, muutoksen hakemisesta 125 §:ssä, muutoksenhakuajasta 127 §:ssä, maksuunpanoa koskevasta perustevalituksesta 128 §:ssä, valituskirjelmän jättämisestä 129 §:ssä, päätöksen oikaisusta muutoksenhaun yhteydessä 130 §:ssä, valituksen siirrosta muutoksenhakuelimelle 131 §:ssä, muutoksenhakuajan jälkeen tulleesta valituksesta 132 §:ssä, päätöksen täytäntöönpanosta 133 §:n 2 momentissa, lainvoimaisen päätöksen poistamisesta 137 §:ssä, eläkevakuutusmaksun viivästyskorosta 146 §:ssä, eläkevakuutusmaksun ulosottokelpoisuudesta 147 §:ssä ja konkurssipesän vastuusta eläkevakuutusmaksuista 147 a §:ssä, sovelletaan myös laiminlyöntimaksua koskevassa asiassa.
+
+Eläkekassan on maksuunpantava Valtiokonttorin määräämä laiminlyöntimaksu viipymättä sitä koskevan päätöksen lainvoimaiseksi tulosta. Eläkekassan on perittävä laiminlyöntimaksu maksuunpanovuotta välittömästi seuraavan viiden kalenterivuoden kuluessa, tai oikeus sen saamiseen vanhentuu.
