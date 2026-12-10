@@ -57,7 +57,8 @@ the act they amend).
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Hand decisions: the declared normalisation; the grammar's coverage; leaving out every act the replay cannot verify.
+Hand decisions: the declared normalisation; the grammar's coverage; leaving out every act the replay
+cannot verify.
 
 ## Verification record
 

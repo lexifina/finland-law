@@ -30,7 +30,7 @@ NOTE_REPLAY = ('Finlex serves only the CURRENT consolidation of a statute. The i
                'and repeal; temporary amendments end the day after their last day in force). Only the end state of each '
                'act is checked against the official consolidation; the earlier versions are not independently confirmed.')
 
-MODEL = 'claude-opus-5-5 (Claude Agent SDK)'
+MODEL = 'an AI model'
 
 
 def csv_row(xs):
@@ -332,7 +332,7 @@ the act they amend).
 
 ## Decisions by hand and AI
 
-No model wrote legal text or ran at build time. The code was written with Claude ({MODEL}) and is plain Python.
+No model wrote legal text or ran at build time. The code was written with an AI model and is plain Python.
 Hand decisions: the declared normalisation; the grammar's coverage; leaving out every act the replay cannot verify.
 
 ## Verification record
